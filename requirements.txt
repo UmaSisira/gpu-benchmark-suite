@@ -1,0 +1,9 @@
+# Core dependencies
+torch>=2.1
+numpy>=1.24
+matplotlib>=3.7
+
+# Dev / test dependencies
+pytest>=7.4
+pytest-cov>=4.1
+ruff>=0.4

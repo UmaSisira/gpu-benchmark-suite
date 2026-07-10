@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-07-10T22:36:15+0000",
+  "python_version": "3.12.3",
+  "device_summary": "Device type      : cpu\nDevice name      : x86_64",
+  "results": [
+    {
+      "name": "training-throughput",
+      "device_type": "cpu",
+      "iterations": 10,
+      "batch_size": 32,
+      "mean_latency_ms": 480.3235,
+      "p50_latency_ms": 479.134,
+      "p95_latency_ms": 533.0406,
+      "std_latency_ms": 26.6668,
+      "throughput_per_sec": 66.62,
+      "peak_memory_mb": 0.0
+    },
+    {
+      "name": "inference-latency",
+      "device_type": "cpu",
+      "iterations": 10,
+      "batch_size": 32,
+      "mean_latency_ms": 154.3682,
+      "p50_latency_ms": 153.7667,
+      "p95_latency_ms": 167.7813,
+      "std_latency_ms": 5.9132,
+      "throughput_per_sec": 207.3,
+      "peak_memory_mb": 0.0
+    },
+    {
+      "name": "portfolio-optimization",
+      "device_type": "cpu",
+      "iterations": 10,
+      "batch_size": 32,
+      "mean_latency_ms": 12.9863,
+      "p50_latency_ms": 12.9294,
+      "p95_latency_ms": 13.8235,
+      "std_latency_ms": 0.3788,
+      "throughput_per_sec": 2464.13,
+      "peak_memory_mb": 0.0
+    },
+    {
+      "name": "strategy-backtesting",
+      "device_type": "cpu",
+      "iterations": 10,
+      "batch_size": 32,
+      "mean_latency_ms": 0.9447,
+      "p50_latency_ms": 0.9434,
+      "p95_latency_ms": 1.0006,
+      "std_latency_ms": 0.027,
+      "throughput_per_sec": 33872.92,
+      "peak_memory_mb": 0.0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Results (keep the curated sample_run, ignore ad-hoc local runs)
+results/example_run/
+results/ci_run/
+results/latest/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs (Slurm)
+logs/
